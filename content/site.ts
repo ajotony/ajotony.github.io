@@ -2,11 +2,11 @@ export const site = {
   name: "Ajibola-Ajo Anthony",
   title: "Cloud & DevOps Engineer",
   location: "Lagos, Nigeria",
-  headline: "I turn slow, manual releases into container deployments that take minutes.",
+  headline: "I introduced containers and cut deployments from hours to minutes.",
   intro:
-    "Cloud & DevOps Engineer running production Linux across multiple clouds, with Docker Swarm, GitHub Actions, Ansible, Terraform and security built in.",
+    "I run 14+ production Linux servers across AWS, DigitalOcean, MTN Cloud and Cybercloud, with the delivery pipelines, backups, hardening and incident response around them.",
   description:
-    "Ajibola-Ajo Anthony, Cloud & DevOps Engineer in Lagos. Containerised releases, CI/CD, production Linux, backups and security, with public code.",
+    "Ajibola-Ajo Anthony, Cloud & DevOps Engineer in Lagos. Containerisation, CI/CD, cloud migration, production Linux, hardening and backups, with public code.",
   email: "ajibolaajoanthony@gmail.com",
   github: "https://github.com/ajotony",
   linkedin: "https://linkedin.com/in/anthony-ajibola-ajo",
@@ -27,8 +27,8 @@ export const principles = [
 
 // The figures under the headline. Only keep what you can explain in an interview.
 export const facts = [
-  { value: "1 hr → mins", label: "deployment time after containerising" },
-  { value: "10+", label: "applications containerised" },
+  { value: "Hours → mins", label: "deployment time after containerising" },
+  { value: "10+", label: "production and staging apps containerised" },
   { value: "14+", label: "production Linux servers" },
   { value: "Dev → Prod", label: "development, UAT, staging, production" },
 ];

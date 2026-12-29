@@ -4,12 +4,15 @@ export const roles = [
     company: "Technology company, Lagos",
     when: "April 2026 to present",
     points: [
-      "Run 14+ production Linux servers across AWS, DigitalOcean, MTN Cloud and Cybercloud.",
-      "Containerised 10+ production and staging applications, taking deployment from about an hour to minutes.",
-      "Build CI/CD with GitHub Actions and deploy to development, UAT, staging and production.",
-      "Own incident response: diagnosis from logs and performance history, root cause and written reports.",
-      "Harden servers with Ansible and set deployment controls: logging, audit trails and health checks.",
-      "Run reverse proxies, TLS, backups and monitoring for business-critical applications.",
+      "Run 14+ production Linux servers across AWS, DigitalOcean, MTN Cloud and Cybercloud, supporting business-critical applications.",
+      "Introduced containerisation in place of traditional deployments: 10+ production and staging applications on Docker, deployment time down from hours to minutes.",
+      "Led the production workload migration to MTN Cloud and supported a CentOS 7 to Debian 12 on-premises migration.",
+      "Build GitHub Actions pipelines for testing, image builds, GHCR publishing, immutable versioning and health checks across development, UAT, staging and production.",
+      "Design Docker, Compose and Swarm deployments with PostgreSQL, MySQL, Redis, Kafka and API gateway services.",
+      "Initiated and automated Linux server hardening with Ansible and GitHub Actions.",
+      "Implement daily incremental PostgreSQL backups with pgBackRest to off-site storage, and DigitalOcean Spaces for backup and long-term storage.",
+      "Own production incident response: log analysis, root cause and structured incident reports.",
+      "Maintain NGINX, Apache and Traefik with TLS, Site24x7 and Netdata monitoring, and deployment governance through logging and audit tracking.",
     ],
   },
   {
@@ -32,21 +35,20 @@ export const roles = [
 ];
 
 export const skills = [
-  { area: "Cloud and infrastructure", tools: "AWS, DigitalOcean, MTN Cloud, Cybercloud, Terraform (certified; used in personal projects)" },
-  { area: "Linux and systems", tools: "Debian, Ubuntu, CentOS, systemd, journald, SAR, LVM, XFS, Bash" },
-  { area: "Containers and orchestration", tools: "Docker, Docker Compose, Docker Swarm" },
-  { area: "CI/CD and automation", tools: "GitHub Actions, Ansible, Python, Jenkins (personal projects)" },
-  { area: "Networking and reverse proxies", tools: "NGINX, Apache, Traefik, DNS, SSL/TLS, Certbot" },
-  { area: "Databases and storage", tools: "PostgreSQL, MySQL, MariaDB, Redis, Kafka, Celery, pgBackRest, Azure Blob Storage, DigitalOcean Spaces" },
-  { area: "Monitoring and observability", tools: "Netdata, PRTG, UptimeRobot, Wazuh. In personal projects: Prometheus, Grafana, Loki, Alertmanager" },
-  { area: "Security and secrets", tools: "SSH and server hardening, access management, Wazuh, Infisical" },
+  { area: "Cloud", tools: "AWS (EC2, S3, IAM, VPC, Security Groups), DigitalOcean, MTN Cloud, Cybercloud, Azure Storage" },
+  { area: "Containers and orchestration", tools: "Docker, Docker Compose, Docker Swarm, GitHub Container Registry" },
+  { area: "IaC and automation", tools: "Terraform, Ansible, GitHub Actions, Bash, Python" },
+  { area: "Linux and systems", tools: "Debian, Ubuntu, CentOS, Windows Server 2019, systemd, LVM, XFS" },
+  { area: "Networking and security", tools: "NGINX, Apache, Traefik, DNS, DHCP, SSL/TLS, Certbot, Fail2Ban, SSH hardening, Infisical, IAM, RBAC, Active Directory" },
+  { area: "Databases and messaging", tools: "PostgreSQL, pgBackRest, MySQL, Kafka, Redis, Celery, Flower" },
+  { area: "Monitoring and observability", tools: "Site24x7, Netdata, Prometheus, Grafana, Alertmanager, Node Exporter, AWS CloudWatch, SNS, Wazuh" },
 ];
 
 // Add a verify link (for example your Credly badge) to show "Verify" next to a certificate.
 export const credentials: { name: string; verify?: string }[] = [
   { name: "HashiCorp Certified: Terraform Associate" },
-  { name: "ISO/IEC 27001:2022 Lead Auditor" },
+  { name: "ISO/IEC 27001:2022 Lead Auditor (Mastermind)" },
   { name: "Oracle Cloud Infrastructure Foundations Associate" },
   { name: "Google Cybersecurity Professional Certificate" },
-  { name: "B.Eng. Electrical and Electronics Engineering, University of Ilorin (CGPA 4.32/5.00)" },
+  { name: "B.Eng. Electrical and Electronics Engineering, University of Ilorin, MTN Foundation Scholar" },
 ];

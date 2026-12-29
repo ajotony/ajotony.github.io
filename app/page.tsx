@@ -7,7 +7,7 @@ import { Section } from "@/components/Section";
 import { SystemPanel } from "@/components/SystemPanel";
 import { credentials, roles, skills } from "@/content/experience";
 import { facts, principles, site, whatIDo } from "@/content/site";
-import { systems } from "@/content/systems";
+import { moreCode, systems } from "@/content/systems";
 import { more, needs, stories } from "@/content/work";
 import { getNotes } from "@/lib/notes";
 
@@ -48,30 +48,6 @@ export default function Home() {
         </dl>
       </div>
 
-      <Section id="needs" title="What staging and production need">
-        <ul className="grid gap-4 sm:grid-cols-2">
-          {needs.map((n) => (
-            <li key={n.need} data-reveal className="lift rounded-[4px] border border-line p-4">
-              <h3 className="mb-1 font-semibold">{n.need}</h3>
-              <p className="mb-2 text-sm text-muted">{n.how}</p>
-              <a className="link text-sm" href={n.proof}>See it<span className="sr-only">: {n.need}</span></a>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
-      <Section id="about" title="How I work">
-        <p className="max-w-prose text-lg" data-reveal>{whatIDo}</p>
-        <div className="mt-8 grid gap-x-8 gap-y-5 sm:grid-cols-2">
-          {principles.map((p) => (
-            <div key={p.title} data-reveal className="border-t-2 border-accent pt-3">
-              <h3 className="font-semibold">{p.title}</h3>
-              <p className="text-sm text-muted">{p.text}</p>
-            </div>
-          ))}
-        </div>
-      </Section>
-
       <Section id="work" title="Selected work">
         <p className="mb-8 max-w-prose text-muted">The problem, the choice and what changed. Names and business details are left out.</p>
         <div className="space-y-14">
@@ -79,8 +55,8 @@ export default function Home() {
             <article key={c.title} id={c.id} data-reveal className="border-b border-line pb-12 last:border-0 last:pb-0">
               <h3 className="mb-4 text-xl font-semibold tracking-tight md:text-2xl">{c.title}</h3>
               {c.compare && (
-                <figure className="compare" aria-label="Deployment time: about an hour before, minutes after">
-                  <div><span>Before · systemd</span><i className="slow" /><b>~1 hour</b></div>
+                <figure className="compare" aria-label="Deployment time: hours before, minutes after">
+                  <div><span>Before · systemd</span><i className="slow" /><b>hours</b></div>
                   <div><span>After · containers</span><i className="fast" /><b>minutes</b></div>
                 </figure>
               )}
@@ -126,6 +102,30 @@ export default function Home() {
         </div>
       </Section>
 
+      <Section id="about" title="How I work">
+        <p className="max-w-prose text-lg" data-reveal>{whatIDo}</p>
+        <div className="mt-8 grid gap-x-8 gap-y-5 sm:grid-cols-2">
+          {principles.map((p) => (
+            <div key={p.title} data-reveal className="border-t-2 border-accent pt-3">
+              <h3 className="font-semibold">{p.title}</h3>
+              <p className="text-sm text-muted">{p.text}</p>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section id="needs" title="What staging and production need">
+        <ul className="grid gap-4 sm:grid-cols-2">
+          {needs.map((n) => (
+            <li key={n.need} data-reveal className="lift rounded-[4px] border border-line p-4">
+              <h3 className="mb-1 font-semibold">{n.need}</h3>
+              <p className="mb-2 text-sm text-muted">{n.how}</p>
+              <a className="link text-sm" href={n.proof}>See it<span className="sr-only">: {n.need}</span></a>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
       <Section id="projects" title="Personal projects" wide>
         <p className="mb-4 max-w-prose text-muted">Separate from my job, with code you can read. Each diagram shows what happens when something fails.</p>
         <p className="mb-10 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
@@ -135,6 +135,11 @@ export default function Home() {
           ))}
         </p>
         <div className="space-y-14">{systems.map((s) => <SystemPanel key={s.slug} system={s} />)}</div>
+        {moreCode.map((m) => (
+          <p key={m.repo} className="mt-10 max-w-prose" data-reveal>
+            <ExternalLink href={m.repo}>{m.title}</ExternalLink>. {m.text}
+          </p>
+        ))}
       </Section>
 
       <Section id="writing" title="Writing">

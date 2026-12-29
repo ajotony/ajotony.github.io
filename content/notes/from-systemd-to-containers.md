@@ -1,7 +1,7 @@
 ---
 title: What changes when a systemd service becomes a container
 date: 2026-12-28
-summary: Moving releases to containers cut deployment from about an hour to minutes. These are the habits that have to move with the application.
+summary: Moving releases to containers cut deployment from hours to minutes. These are the habits that have to move with the application.
 draft: false
 ---
 

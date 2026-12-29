@@ -28,7 +28,7 @@ export const systems: System[] = [
   {
     slug: "release",
     title: "Releases into private subnets",
-    summary: "Nexora: Next.js, NestJS and Celery on a three-node Docker Swarm in private AWS subnets, released by GitHub Actions with no stored AWS keys. Built, verified, then torn down. The platform is the work; the app on it is a demo.",
+    summary: "Nexora: Next.js, NestJS and Celery on a three-node Docker Swarm in private AWS subnets, released by GitHub Actions with no stored AWS keys. Built, verified running, then torn down. The focus is the platform.",
     proof: ["Application endpoints returned HTTP 200.", "Prometheus targets were up, and Grafana showed host and PostgreSQL metrics.", "Loki returned container logs, and jobs completed in the app."],
     problem: "Several services have to be built, released and connected the same way every time, without exposing the servers they run on.",
     broke: [],
@@ -261,4 +261,4 @@ export const systems: System[] = [
   },
 ];
 
-export const moreCode = [{ title: "Two-tier AWS architecture with Terraform", repo: `${gh}/terraform-aws-two-tier-app` }];
+export const moreCode = [{ title: "Two-tier AWS architecture with Terraform", text: "A VPC with public and private subnets, EC2 in front of RDS for MySQL, and S3 remote state.", repo: `${gh}/terraform-aws-two-tier-app` }];
